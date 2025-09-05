@@ -1,2 +1,2 @@
-# portif-lio_BR
-Código referente a meu portifólio em PT/BR
+# portfolio_BR
+Código referente a meu portfólio em PT/BR
